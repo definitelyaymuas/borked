@@ -1,0 +1,35 @@
+body {
+  background: rgb(162, 172, 253);
+  color: rgb(56, 0, 72);
+  font-family: Comic Sans MS, cursive;
+  text-align: center;
+}
+
+button {
+  font-size: 20px;
+  padding: 10px;
+  background: rgb(100, 62, 253);
+  border: 5px dashed rgb(34, 2, 51);
+  cursor: pointer;
+}
+
+input {
+  font-size: 18px;
+}
+
+#spinner {
+    margin-top: 20px;
+    font-size: 24px;
+    color: rgb(25, 0, 255);
+    animation: spin 0.3s infinite linear;
+
+}
+
+.hidden {
+    display: none;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
